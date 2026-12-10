@@ -1,3 +1,3 @@
 <p align="center">
-<img src="./.github/assets/readme-aura-component-0-6c130b75.svg" width="410" height="210" /><img src="./.github/assets/readme-aura-component-1-252b4b12.svg" width="410" height="210" />
+<img src="./.github/assets/readme-aura-component-0-43bbd52c.svg" width="410" height="210" /><img src="./.github/assets/readme-aura-component-1-252b4b12.svg" width="410" height="210" />
 </p>
